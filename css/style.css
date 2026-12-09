@@ -466,6 +466,24 @@ p {
     color:rgb(235, 186, 186);
 }
 
+.final {
+    background-color:rgb(231, 40, 132);
+    border: 1px black solid;
+    padding: 2%;
+    text-align: center;
+    margin-bottom: 1%;
+}
+.grade {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+}
+.reflection {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+}
+
 
 
 
