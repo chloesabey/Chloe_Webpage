@@ -11,12 +11,21 @@ html {
     font-size: 16px;
 }
 
+ h1 {
+    text-align: justify;
+    color: rgb(231, 40, 132);
+    font-family: "helvetica-lt-pro", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 60px;
+    margin-top: 4%;
+    margin-left: 1%;
+}
+
 body {
     width: 100%;
     min-height: 100vh;
-    /* border: 5px dashed red; */
-
-    background-color: rgb(248, 229, 219);
+    background-color: rgb(248, 225, 213);
     color: rgb(0, 0, 0);
     font-family: "sets-grotesk-l", sans-serif;
     font-weight: 200;
@@ -29,83 +38,136 @@ body {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-between;
-    margin: 2%;
+    margin: 1%;
     margin-bottom: 1%;
     border: solid black 1px;
 }
 
-h1 {
-    /* background-color: aqua; */
-}
-
-.navbar { 
+nav { 
     background-color: rgb(192, 188, 89);
-    min-height: 80px;
-    margin-top: 10px;
-    margin: 2%;
-    padding: 15px;
+    margin: 1%;
+    padding: 1%;
     border: solid black 1px;
-
     display: flex;
-    justify-content:space-evenly;
-    align-items: flex-end;
-    flex-wrap: wrap;
-    margin-top: 1%;
-    margin-bottom: 2%;
-    padding-left: 55%
+    justify-content:space-between;
+    align-items: center;
+    padding: 2.5%;
 }
 
 nav a {
     color:black;
-    font-size: 120%;
+    font-size: 130%;
     text-decoration: none;
     font-family: "sets-grotesk-l", sans-serif;
     font-weight: 200;
     font-style: normal;
 }
 
- ul {
+nav ul {
     display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    margin-left: 50%;
+}
+
+ul li {
     list-style: none;
-    gap: 15px 20px;
-    /* background-color: bisque; */
-
- }
-
- h1 {
-    text-align: justify;
-    color: rgb(231, 40, 132);
-    font-family: "helvetica-lt-pro", sans-serif;
-    font-weight: 700;
+    padding: 0px 20px;
+}
+ul li a {
+    text-decoration: none;
+    color:black;
+    font-size: 130%;
+    text-decoration: none;
+    font-family: "sets-grotesk-l", sans-serif;
+    font-weight: 200;
     font-style: normal;
-    font-size: 60px;
-    margin-top: 4%;
-    margin-left: 1%;
-
-}
-
-h2 {
-    /* background-color: chartreuse; */
-}
-    
-h3 {
-    /* background-color: indianred; */
-    text-align: center;
-    /* padding: 5%; */
 }
 
 main {
-    margin: 2%;
+    margin: 1%;
 }
 
 .content {
-    /* background-color: brown; */
-    /* border: dotted; */
+    /* background-color: yellow;  */
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;    
+    padding-bottom: 40%;
 }
+
+.maincontent {
+    font-family: "helvetica-neue-lt-pro",sans-serif;
+}
+
+.welcome {
+    /* background-color: aqua; */
+    padding: 0%;
+    font-family: "helvetica-neue-lt-pro",sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    padding: 1%;
+    font-size: 20px;
+    margin-left: 16%;
+    text-align: left;
+}
+.name {
+ /* background-color: blueviolet; */
+ font-style: normal;
+ font-size: 16px;
+ margin-left: 20%;
+ margin-top: 4%;
+ text-align: center;
+}
+
+.gallery{
+    width: 100%;
+    position: relative;
+}
+
+.gallery img {
+    width: 25%;
+    position: absolute;
+    z-index: 10;
+    transition: all .4s;
+    box-shadow: -3px 1px 5px rgba(0, 0, 0, 0.5);
+}
+.img1 {
+    right:40rem;
+    top:2rem;
+}
+.img2 {
+    right:44rem;
+    top: 16rem;
+}
+.img3 {
+    right: 35rem;
+}
+.img4 {
+    top:6rem;
+    right:6rem;
+
+}
+.img5 {
+    top:5rem;
+    right:25rem;
+}
+.img6 {
+    right:10rem;
+    top:3rem;
+}
+.img7 {
+    top:1rem;
+    right: 19rem;
+} 
+
+.gallery img:hover {
+    z-index: 20;
+    transform: scale(1.2);
+}
+
+
 
 section {
     display: flex;
@@ -113,53 +175,31 @@ section {
     flex-wrap: nowrap;
 }
 
-.maincontent {
-    /* border: dotted; */
-    padding: 4%;
-}
-
-.welcome {
-    /* background-color: chocolate; */
-    font-family: "helvetica-neue-lt-pro",sans-serif;
-    font-weight: 700;
-    font-style: normal;
-    text-align: center;
-    padding: 2%;
-    font-size: 15px;
-    /* margin-top:10%; */
-}
 
 .summary {
-    /* background-color: aquamarine; */
+    background-color: aquamarine;
 }
 
-.side-images {
-    /* background-color: aqua; */
-    /* border: solid black 2px; */
-    display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    width: 30%;
-
-    position: relative;
-    transition-duration: 0.5s;
-    
-}
-
-.side-images:hover {
-    transform: scale(120%)
-}
 
 .about-me {
-    /* background-color: blueviolet; */
+    /* background-color: aliceblue; */
     /* border: solid black 2px; */
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
     margin-left: 1%;
-    /* margin-right: 10%;
-    margin-left:3%; */
+    margin-right: 4%;
+    margin-left: 3%;
+  
 }
+.side-images {
+    width: 30%;
+}
+
+.side-images img:hover {
+    transform: scale(1.1);
+}
+
 .about-me-summary {
     border: solid black 1px;
 }
@@ -188,35 +228,33 @@ p {
 
 .additional {
     /* background-color: pink; */
-    /* border: solid black 10px; */
+    border: solid black 1px;
+    padding: 2%;
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    /* justify-content: space-evenly; */
-    margin-left: 1%;    /* margin-left: 10%; */
+    margin-right: 3%;
+
 }
 
 .fall {
-    /* background-color: darkmagenta; */
-    border: solid black 1px;
+    background-color: rgb(146, 104, 146);
+    /* border: solid black 1px; */
+    padding: 5%;
+    padding-right: 8%;
     font-size: 15px;
-    /* padding: 10%; */
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
+    margin-top: 5%;
     
 }
 
 .fall-content {
     margin-top: 15px;
-    /* background-color: yellow; */
-    list-style: none;
     font-size: 15px;
-    padding: 5%;
 }
-.fall-content h4 {
-    border: solid black 1px;
-}
+
 
 .contact {
     /* background-color: teal; */
@@ -225,28 +263,14 @@ p {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    padding: 5%;
     border: solid black 1 px;
-    margin-top: 0%;
-}
-.contact h3 {
-    /* border: solid black 1px; */
-    padding: 2%;
-}
-h4 {
-    text-align: center;
-     font-family: "sets-grotesk-l", sans-serif;
-    font-weight: 200;
-    font-style: normal;
-    /* border: dotted black 2px; */
 }
 
 .baby-header h2 {
-    /* background-color: brown; */
-    text-align: center;
+?    text-align: center;
     border: solid black 1px;
-    margin-right: 2%;
-    margin-left: 2%;
+    margin-right: 1%;
+    margin-left: 1%;
     padding: 2%;
     padding-bottom: 0%;
     padding-left: 0.5%;
@@ -260,12 +284,13 @@ h4 {
     /* background-color: aqua; */
     display: flex;
     flex-direction: row;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: space-between;   
     padding: 0%;
     margin-left: 1%;
     margin-right:1%;
-    /* background-color: brown; */
+    /* background-color: rgb(214, 164, 164); */
+    /* padding: 2%; */
 }
 
 .inspo-one {
@@ -273,16 +298,19 @@ h4 {
 }
 
 .Lid-Thom {
-    /* background-color: blue; */
+    /* background-color: rgb(100, 46, 82); */
     border: solid black 1px;
-    padding: 3%;
-    margin: 2%;
-    font-size: 20px;
+    padding: 1%;
+    margin: 0%;
+    font-size: 175%;
+    text-align: center;
+    
 }
 
 .image-one {
-    /* background-color: chartreuse; */
     align-self: center;
+    margin-top: 1%;
+
 }
 
 .lid-thom-text {
@@ -293,19 +321,21 @@ h4 {
 }
 
 .inspo-two {
-    /* background-color: chocolate; */
+  
 }
 
 .Trey-Flanigan {
     /* background-color: crimson; */
     border: solid black 1px;
-    padding: 3%;
-    margin: 2%;
-    font-size: 20px;
+    padding: 1%;
+    margin: 0;
+    font-size: 175%;
+    text-align: center;
 }
 .image-two {
     /* background-color: darksalmon; */
     align-self: center;
+    margin-top: 1%;
 }
 .trey-text {
 /* background-color: darkmagenta; */
@@ -320,14 +350,16 @@ h4 {
 .maria {
     /* background-color: darkorange; */
     border: solid black 1px;
-    padding: 4%;
-    margin: 2%;
-    font-size: 20px;
+    padding: 1%;
+    margin: 0%;
+    font-size: 175%;
+    text-align: center;
 
 }
 .image-three {
     /* background-color: darkcyan; */
     align-self: center;
+    margin-top: 1%;
 }
 .maria-text {
     /* background-color: chartreuse; */
@@ -335,24 +367,115 @@ h4 {
     padding: 3%;
     margin: 2%;
 }
+
+
 .project-links {
-    /* background-color: blue; */
+    /* background-color: aqua; */
+    border: 1px black solid;
+    padding: 2%;
+    margin-right: 1%;
+    margin-left: 1%;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: oblique;
+    list-style: none;
+
+}
+.project-links a {
+    text-decoration: none;
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;  
-    padding: 2%;
-    margin: 2%;
+    padding: 0%;
+    margin: 0%;
     font-size: 30px;
-    border: solid black 1px;
-    /* background-color: aquamarine; */
+    color:black;
+    transition: background-color 0.3 ease, color 0.3 ease;
+} 
+
+.project-links a:hover {
+    background-color: rgb(231, 40, 132);
+    color:white;
 }
+
+.check1 {
+    background-color:rgb(231, 40, 132);
+    border: 1px black solid;
+    padding: 2%;
+    text-align: center;
+    margin-bottom: 1%;
+}
+.entry-1-check-1 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-2-check-1 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-3-check-1 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-4-check-1 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-1-check-2 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-2-check-2 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.entry-3-check-2 {
+    padding:2%;
+    font-size: 130%;
+    border: 1px black solid;
+
+}
+.check2 {
+    border: 1px black solid;
+    padding: 2%;
+    background-color:rgb(231, 40, 132);
+    text-align:center;
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+
+.checkpoint-content p {
+    /* background-color: chartreuse; */
+    text-align: left;
+    transition: background-color 0.3 ease, color 0.3 ease;
+}
+.checkpoint-content p:hover {
+    background-color: rgb(103, 21, 59);
+    color:rgb(235, 186, 186);
+}
+
+
+
+
+
 
 @media screen and (max-width: 600px) {
     
 .inspo-content {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: space-between;
 }
 .project-links {
